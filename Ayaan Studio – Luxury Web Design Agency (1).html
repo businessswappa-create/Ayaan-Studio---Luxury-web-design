@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ayaan Studio – Luxury Web Design Agency</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070605;--bg2:#0f0d0a;--line:#2b2417;--gold:#c9a24b;--gold2:#ecd592;--ivory:#f4ecd9;--mute:#a79d86;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ivory);font-family:var(--sans);font-weight:300;line-height:1.7}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.gold{background:linear-gradient(100deg,#8e6d2a,#e9d28e 35%,#c9a24b 55%,#f6e6b0 80%,#9a7630);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+header{position:sticky;top:0;z-index:20;background:rgba(7,6,5,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:.14em}
+nav ul{display:flex;gap:32px;list-style:none;margin:0;padding:0;font-size:14px}
+nav ul a{color:var(--mute);transition:color .2s}
+nav ul a:hover{color:var(--gold2)}
+.btn{display:inline-block;padding:13px 30px;border:1px solid var(--gold);color:var(--gold2);font-size:14px;font-weight:500;transition:background .25s,color .25s}
+.btn:hover{background:var(--gold);color:#120e05}
+.btn.solid{background:linear-gradient(100deg,#b88f36,#ecd592,#b88f36);color:#120e05;border-color:transparent}
+
+.hero{min-height:calc(100vh - 68px);display:flex;align-items:center;position:relative;overflow:hidden;
+  background:radial-gradient(60% 55% at 78% 40%,rgba(201,162,75,.16),transparent 70%)}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(46px,8.4vw,112px);line-height:1;letter-spacing:-.01em;margin:0 0 28px;max-width:11ch;position:relative}
+.hero h1::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,240,190,.75) 50%,transparent 65%);mix-blend-mode:overlay;transform:translateX(-120%);animation:foil 2.4s .5s ease-out forwards}
+@keyframes foil{to{transform:translateX(120%)}}
+.hero p{max-width:46ch;color:var(--mute);font-size:18px;margin:0 0 40px}
+.hero .cta{display:flex;gap:16px;flex-wrap:wrap}
+.ring{position:absolute;right:-8vw;top:50%;width:min(52vw,560px);aspect-ratio:1;transform:translateY(-50%);border-radius:50%;
+  border:1px solid rgba(201,162,75,.55);box-shadow:inset 0 0 0 28px #070605,inset 0 0 0 29px rgba(201,162,75,.3),0 0 120px rgba(201,162,75,.12);pointer-events:none}
+.ring::before{content:"";position:absolute;inset:18%;border-radius:50%;border:1px solid rgba(236,213,146,.35)}
+
+section{padding:110px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,58px);line-height:1.08;margin:0 0 18px}
+.lead{color:var(--mute);max-width:56ch;margin:0 0 56px;font-size:17px}
+
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.svc{background:var(--bg);padding:38px 30px;transition:background .3s}
+.svc:hover{background:var(--bg2)}
+.svc h3{font-family:var(--serif);font-size:27px;font-weight:500;margin:0 0 10px;color:var(--gold2)}
+.svc p{margin:0;color:var(--mute);font-size:15px}
+
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.card{border:1px solid var(--line);background:var(--bg2)}
+.shot{height:210px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.shot i{position:absolute;display:block}
+.s1{background:linear-gradient(135deg,#17120a,#2a2010)}
+.s1 i:nth-child(1){left:12%;top:22%;width:46%;height:10px;background:var(--gold)}
+.s1 i:nth-child(2){left:12%;top:40%;width:62%;height:42px;background:rgba(244,236,217,.9)}
+.s1 i:nth-child(3){right:10%;bottom:14%;width:70px;height:70px;border:1px solid var(--gold);border-radius:50%}
+.s2{background:linear-gradient(160deg,#0c0c0c,#1d1708)}
+.s2 i{width:26%;height:56%;bottom:0;background:linear-gradient(#c9a24b,#6d5420)}
+.s2 i:nth-child(1){left:12%;height:40%}.s2 i:nth-child(2){left:37%;height:62%}.s2 i:nth-child(3){left:62%;height:80%}
+.s3{background:#0d0b08}
+.s3 i{border:1px solid var(--gold);border-radius:50%;width:120px;height:120px;left:50%;top:50%;transform:translate(-50%,-50%)}
+.s3 i:nth-child(2){width:80px;height:80px;border-color:var(--gold2)}
+.s3 i:nth-child(3){width:160px;height:160px;opacity:.4}
+.card div.t{padding:22px 24px}
+.card h3{margin:0 0 4px;font-family:var(--serif);font-size:25px;font-weight:500}
+.card p{margin:0;color:var(--mute);font-size:14px}
+
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px;counter-reset:s}
+.steps li{counter-increment:s;border-top:1px solid var(--gold);padding-top:20px}
+.steps li::before{content:counter(s);font-family:var(--serif);font-size:44px;color:var(--gold);line-height:1;display:block;margin-bottom:10px}
+.steps h3{margin:0 0 6px;font-size:18px;font-weight:500}
+.steps p{margin:0;color:var(--mute);font-size:15px}
+
+.contact{text-align:center;background:radial-gradient(50% 70% at 50% 100%,rgba(201,162,75,.14),transparent 70%)}
+.contact h2{max-width:16ch;margin:0 auto 18px}
+.contact .lead{margin:0 auto 36px}
+.cta2{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}.btn.wa{background:#25d366;color:#06220f;border-color:transparent}.btn.wa:hover{background:#3be37b;color:#06220f}.num{margin:22px 0 0;color:var(--mute);font-size:14px}.fab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.5),0 0 0 1px rgba(236,213,146,.4)}.fab svg{width:30px;height:30px;fill:#fff}footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+::selection{background:var(--gold);color:#120e05}
+html{scrollbar-color:var(--gold) var(--bg);scrollbar-width:thin}
+body::before{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;background:linear-gradient(90deg,#8e6d2a,#ecd592,#c9a24b);transform-origin:0 50%;transform:scaleX(0)}
+@supports(animation-timeline:scroll()){.progress{animation:prog linear both;animation-timeline:scroll(root)}@keyframes prog{to{transform:scaleX(1)}}}
+nav ul a{position:relative;padding:6px 0}
+nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold2);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+nav ul a:hover::after{transform:scaleX(1)}
+.btn{position:relative;overflow:hidden;isolation:isolate;letter-spacing:.02em}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 30%,rgba(255,245,200,.55) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn:hover::before{transform:translateX(120%)}
+.btn:hover{box-shadow:0 0 28px rgba(201,162,75,.35)}
+.btn.wa::before{display:none}
+.svc{position:relative}
+.svc::after{content:"";position:absolute;left:30px;right:30px;bottom:0;height:2px;background:linear-gradient(90deg,var(--gold),transparent);transform:scaleX(0);transform-origin:left;transition:transform .45s}
+.svc:hover::after{transform:scaleX(1)}
+.svc:hover h3{color:var(--ivory)}
+.card{position:relative;transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s,border-color .4s}
+.card:hover{transform:translateY(-8px);border-color:var(--gold);box-shadow:0 24px 50px -20px rgba(201,162,75,.35)}
+.shot i{transition:transform .6s}
+.card:hover .shot i{transform:scale(1.06)}
+.steps li{transition:border-color .3s,transform .3s}
+.steps li:hover{border-color:var(--gold2);transform:translateY(-4px)}
+.steps li::before{background:linear-gradient(180deg,#ecd592,#8e6d2a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fab{transition:transform .3s,box-shadow .3s}
+.fab:hover{transform:scale(1.1)}
+.ring::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:1px dashed rgba(201,162,75,.4)}
+@media(prefers-reduced-motion:no-preference){
+ .ring::after{animation:spin 60s linear infinite}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ .hero p,.hero .cta{animation:rise .9s .9s both cubic-bezier(.2,.7,.2,1)}
+ .hero .cta{animation-delay:1.1s}
+ @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+ .fab::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ping 2.4s infinite}
+ @keyframes ping{to{transform:scale(1.7);opacity:0}}
+}
+@media(max-width:720px){nav ul{display:none}.ring{opacity:.35;right:-30vw}section{padding:80px 0}}
+@media(prefers-reduced-motion:reduce){.hero h1::after{animation:none;display:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header><div class="wrap"><nav>
+  <a class="logo gold" href="#top">AYAAN</a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#process">Process</a></li></ul>
+  <a class="btn" href="#contact">Start a project</a>
+</nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="ring" aria-hidden="true"></div><div class="wrap">
+  <h1 class="gold">Websites worth their weight in gold.</h1>
+  <p>Ayaan Studio designs and builds fast, elegant websites for brands that want to look as premium as they are.</p>
+  <div class="cta"><a class="btn solid" href="#contact">Book a free consultation</a><a class="btn" href="#work">See our work</a></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <h2>What we build</h2>
+  <p class="lead">One team for design, development and launch, so your site feels consistent from first click to checkout.</p>
+  <div class="services">
+    <div class="svc"><h3>Website design</h3><p>Custom layouts shaped around your brand, never a template with your logo on it.</p></div>
+    <div class="svc"><h3>Web development</h3><p>Clean, fast code that works on every phone, tablet and screen.</p></div>
+    <div class="svc"><h3>E-commerce</h3><p>Stores that present your products beautifully and make buying simple.</p></div>
+    <div class="svc"><h3>Branding</h3><p>Logo, colours and type that give your business a confident identity.</p></div>
+    <div class="svc"><h3>SEO and speed</h3><p>Pages that load quickly and rank, so the right customers find you.</p></div>
+    <div class="svc"><h3>Care plans</h3><p>Hosting, updates and support after launch, so you never worry about it.</p></div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <p class="lead">A few sample projects. Replace these with your real client work.</p>
+  <div class="work">
+    <div class="card"><div class="shot s1"><i></i><i></i><i></i></div><div class="t"><h3>Maison Noor</h3><p>Jewellery e-commerce store</p></div></div>
+    <div class="card"><div class="shot s2"><i></i><i></i><i></i></div><div class="t"><h3>Halden Capital</h3><p>Investment firm website</p></div></div>
+    <div class="card"><div class="shot s3"><i></i><i></i><i></i></div><div class="t"><h3>Oro Hotels</h3><p>Booking site for a boutique hotel</p></div></div>
+  </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <h2>How we work</h2>
+  <p class="lead">A clear path from first call to launch day.</p>
+  <ol class="steps">
+    <li><h3>Discover</h3><p>We learn your business, customers and goals.</p></li>
+    <li><h3>Design</h3><p>You review a full visual design before any code is written.</p></li>
+    <li><h3>Build</h3><p>We develop, test and refine every page.</p></li>
+    <li><h3>Launch</h3><p>We go live and stay on hand for support.</p></li>
+  </ol>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2 class="gold">Let's build your next website.</h2>
+  <p class="lead">Tell us about your project and we will reply within one working day.</p>
+  <div class="cta2"><a class="btn wa" href="https://wa.me/923314893006?text=Hi%20Ayaan%20Studio%2C%20I%20want%20a%20website." target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn solid" href="mailto:businessswappa@gmail.com">businessswappa@gmail.com</a></div><p class="num">WhatsApp: 0331 4893006</p>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Ayaan Studio</span><span>Lahore, Pakistan</span></div></footer>
+<a class="fab" href="https://wa.me/923314893006?text=Hi%20Ayaan%20Studio%2C%20I%20want%20a%20website." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.4L3 29l6.8-1.8A13 13 0 1 0 16 3zm0 23.7c-2 0-3.900-.5-5.600-1.500l-.4-.2-4 1 1.100-3.900-.3-.4A10.700 10.700 0 1 1 16 26.700zm5.900-8c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.700 8.700 0 0 1-4.300-3.800c-.3-.6.300-.5.900-1.700.1-.2.100-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700c0 1.600 1.200 3.200 1.300 3.400s2.300 3.500 5.600 4.900c2 .9 2.800.9 3.800.8.600-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4z"/></svg></a>
+</body>
+</html>
